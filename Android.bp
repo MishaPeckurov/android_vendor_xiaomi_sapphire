@@ -6,9 +6,6 @@ soong_namespace {
     imports: [
         "device/xiaomi/sapphire",
         "hardware/xiaomi",
-        "vendor/qcom/opensource/commonsys-intf/display",
-        "vendor/qcom/opensource/dataservices",
-        "vendor/qcom/opensource/display",
     ],
 }
 
